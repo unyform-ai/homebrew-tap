@@ -6,18 +6,18 @@ class Mechcrate < Formula
   homepage "https://mechcrate.dev"
   # macOS is the top-level url (universal binary, both architectures); brew
   # scans the version from it, so no explicit `version` stanza.
-  url "https://github.com/unyform-ai/mech-crate-releases/releases/download/v0.1.12/mx-v0.1.12-universal-apple-darwin.tar.gz"
-  sha256 "20c15a4404aa521daa775c2035109196d342b3a95e9ebe485df841821987b713"
+  url "https://github.com/unyform-ai/mech-crate-releases/releases/download/v0.1.13/mx-v0.1.13-universal-apple-darwin.tar.gz"
+  sha256 "b90c7a77907d87d551a289a18feac44cdbf5509004e251acf93dc1f98b588354"
   license any_of: ["Apache-2.0", "MIT"]
 
   on_linux do
     on_arm do
-      url "https://github.com/unyform-ai/mech-crate-releases/releases/download/v0.1.12/mx-v0.1.12-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d0db5cfc4a8c835218cc500c7bca54b9190031fa29665e2919c0a065b4983092"
+      url "https://github.com/unyform-ai/mech-crate-releases/releases/download/v0.1.13/mx-v0.1.13-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "680edb372b8c418fdd4c7ff141b03656d0f2393fcc0936475a75577d567a62cb"
     end
     on_intel do
-      url "https://github.com/unyform-ai/mech-crate-releases/releases/download/v0.1.12/mx-v0.1.12-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f70d5a7b7a592e867565f4aa51670dd482ecf1c1f3cc6d238b11135cca441bd2"
+      url "https://github.com/unyform-ai/mech-crate-releases/releases/download/v0.1.13/mx-v0.1.13-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "aafed251ba56eebfec778184b52036fd50be3a9a997c8604a742d6bed763bfcb"
     end
   end
 
@@ -32,6 +32,6 @@ class Mechcrate < Formula
   end
 
   test do
-    assert_match "mx 0.1.12", shell_output("#{bin}/mx --version")
+    assert_match "mx 0.1.13", shell_output("#{bin}/mx --version")
   end
 end
